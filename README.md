@@ -1,2 +1,2 @@
-# gamified_study_budy
+# gamified_study_buddy
 A fun way to turn your tasks into an RPG.
